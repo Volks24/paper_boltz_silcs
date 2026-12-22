@@ -1,0 +1,23 @@
+# Entorno para PocketMiner (Meller et al., Nat Commun 2023), repo Mickdub/gvp rama pocket_pred.
+#
+# El pocketminer.yml del repo no tiene versiones fijadas (los autores las sacaron a proposito)
+# y trae un 'prefix:' que apunta al cluster de ellos. Sin pinear, conda-forge resuelve a
+# TensorFlow 2.1x con Python 3.12+, que rompe el codigo de la era TF 2.1 (MQAModel, tf.keras).
+#
+# Aca se pinea a TF 2.9, que el README declara explicitamente como probado, con Python 3.9 y
+# numpy < 1.24 (mdtraj 1.9.7 y el codigo usan alias de numpy removidos en 1.24).
+#
+#   conda env create -f pocketminer_env.yml
+#   conda activate pocketminer
+name: pocketminer
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - numpy<1.24
+  - scipy
+  - pandas
+  - tensorflow=2.9
+  - tqdm
+  - mdtraj=1.9.7
+  - pyyaml
