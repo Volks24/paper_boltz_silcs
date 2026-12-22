@@ -1,0 +1,7 @@
+,,n,Backbone (Å),Side chains (Å),χ1 (°),φ/ψ (°)
+Rigid,Ethanol,132,0.43,0.81,10.4,5.9
+Rigid,Phenol,114,0.43,0.82,10.4,5.9
+Flexible,Ethanol,76,0.57,1.13,15.5,6.8
+Flexible,Phenol,83,0.55,1.13,14.7,6.6
+Cryptic,Ethanol,224,0.54,1.02,13.1,6.4
+Cryptic,Phenol,233,0.60,1.07,13.4,7.1

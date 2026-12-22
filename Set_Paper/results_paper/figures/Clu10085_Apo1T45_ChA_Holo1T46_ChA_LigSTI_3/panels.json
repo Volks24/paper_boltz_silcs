@@ -1,0 +1,23 @@
+{
+  "case_id": "Clu10085_Apo1T45_ChA_Holo1T46_ChA_LigSTI_3",
+  "holo": "1T46",
+  "apo": "1T45",
+  "seq": "apo",
+  "lig": "STI",
+  "n_lig_atoms": 37,
+  "label": "Cryptic pocket \u2013 c-KIT kinase",
+  "probes": [
+    "acetate",
+    "phenol",
+    "ethanol"
+  ],
+  "dists": {
+    "acetate": 0.57,
+    "phenol": 0.54,
+    "ethanol": 1.01
+  },
+  "png": {
+    "crystal": "panel_crystal.png",
+    "prediction": "panel_prediction.png"
+  }
+}

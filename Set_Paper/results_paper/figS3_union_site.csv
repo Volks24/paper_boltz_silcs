@@ -1,0 +1,9 @@
+k,added,probes,gain,rigid,flexible,cryptic,all,n
+1,Acetate,Acetate,66.20,88.78,77.50,55.63,66.20,1364
+2,Phenol,Acetate + Phenol,12.32,92.86,88.94,71.11,78.52,1341
+3,Acetamide,Acetate + Phenol + Acetamide,4.47,94.18,92.39,76.90,82.99,1329
+4,Methylammonium,Acetate + Phenol + Acetamide + Methylammonium,1.89,94.85,93.88,79.31,84.88,1323
+5,Acetonitrile,Acetate + Phenol + Acetamide + Methylammonium + Acetonitrile,0.98,95.53,93.85,80.60,85.87,1316
+6,Ethanol,Acetate + Phenol + Acetamide + Methylammonium + Acetonitrile + Ethanol,0.72,95.52,94.36,81.62,86.59,1312
+7,Benzene,Acetate + Phenol + Acetamide + Methylammonium + Acetonitrile + Ethanol + Benzene,0.39,95.49,94.30,82.28,86.97,1305
+8,Isopropanol,Acetate + Phenol + Acetamide + Methylammonium + Acetonitrile + Ethanol + Benzene + Isopropanol,0.11,95.44,94.30,82.50,87.09,1301

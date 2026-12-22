@@ -1,0 +1,48 @@
+# Clu10302_Apo2YA4_ChA_Holo2YA6_ChA_LigDAN_1777 - generado por scripts/figure_panels.py
+set bgColor white
+open crystal.pdb name crystal
+open model_acetate.pdb name acetate
+open model_phenol.pdb name phenol
+open model_ethanol.pdb name ethanol
+hide #* atoms
+hide #* cartoons
+hide #* ribbons
+hide #* surfaces
+hide #* pseudobonds
+lighting soft
+graphics silhouettes false
+show #1 cartoons
+color #1 #9aa6b2 cartoons
+transparency #1 40 cartoons
+show #1/A:332,333,351,357,401,402,419,421,427,428,550,575,583,587,632,648,680,706,737 atoms
+style #1/A:332,333,351,357,401,402,419,421,427,428,550,575,583,587,632,648,680,706,737 stick
+color #1/A:332,333,351,357,401,402,419,421,427,428,550,575,583,587,632,648,680,706,737 #59646f
+size #1/A:332,333,351,357,401,402,419,421,427,428,550,575,583,587,632,648,680,706,737 stickRadius 0.09
+show #1/A:1777 atoms
+style #1/A:1777 stick
+color #1/A:1777 #2b2b2b
+size #1/A:1777 stickRadius 0.26
+view #1/A:1777 pad 0.25
+clip off
+save panel_crystal.png width 1400 supersample 3 transparentBackground false
+hide #1 cartoons
+hide #1/A:332,333,351,357,401,402,419,421,427,428,550,575,583,587,632,648,680,706,737 atoms
+color #1/A:1777 #7a828a
+size #1/A:1777 stickRadius 0.22
+transparency #1/A:1777 10 atoms
+show #2 cartoons
+color #2 #9aa6b2 cartoons
+transparency #2 52 cartoons
+show #2/B,C,D,E,F,G,H,I,J,K atoms
+style #2/B,C,D,E,F,G,H,I,J,K ball
+color #2/B,C,D,E,F,G,H,I,J,K #2a78d6
+size #2/B,C,D,E,F,G,H,I,J,K ballScale 0.30 stickRadius 0.22
+show #3/B,C,D,E,F,G,H,I,J,K atoms
+style #3/B,C,D,E,F,G,H,I,J,K ball
+color #3/B,C,D,E,F,G,H,I,J,K #eda100
+size #3/B,C,D,E,F,G,H,I,J,K ballScale 0.30 stickRadius 0.22
+show #4/B,C,D,E,F,G,H,I,J,K atoms
+style #4/B,C,D,E,F,G,H,I,J,K ball
+color #4/B,C,D,E,F,G,H,I,J,K #008300
+size #4/B,C,D,E,F,G,H,I,J,K ballScale 0.30 stickRadius 0.22
+save panel_prediction.png width 1400 supersample 3 transparentBackground false

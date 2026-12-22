@@ -1,0 +1,7 @@
+Ligand heavy atoms,Copies per run,Found (%),Mean on ligand (found),≥ 3 on ligand (%),Copies outside site (%),Predictions (n)
+≤ 17,3 copies,65.9,1.33,2.1,52.8,522
+≤ 17,5 copies,75.1,1.45,4.2,60.7,522
+18–26,3 copies,70.7,1.38,3.9,49.3,484
+18–26,5 copies,76.4,1.53,6.2,58.9,484
+> 26,3 copies,67.0,1.54,5.7,44.9,454
+> 26,5 copies,82.8,1.78,16.3,49.5,454

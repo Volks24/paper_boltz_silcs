@@ -1,0 +1,24 @@
+{
+  "case_id": "Clu10302_Apo2YA4_ChA_Holo2YA6_ChA_LigDAN_1777",
+  "holo": "2YA6",
+  "apo": "2YA4",
+  "seq": "holo",
+  "lig": "DAN",
+  "n_lig_atoms": 20,
+  "label": "Rigid pocket \u2013 S. pneumoniae NanA sialidase",
+  "probes": [
+    "acetate",
+    "phenol",
+    "ethanol"
+  ],
+  "dists": {
+    "acetate": 0.3,
+    "phenol": 0.33,
+    "ethanol": 0.3
+  },
+  "mols": null,
+  "png": {
+    "crystal": "panel_crystal.png",
+    "prediction": "panel_prediction.png"
+  }
+}

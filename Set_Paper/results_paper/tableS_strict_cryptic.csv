@@ -1,0 +1,16 @@
+subset,label,copies,cases,pairs,hits,pct,ci_lo,ci_hi
+strict,"Cryptic, seen in holo (strict)",1,75,214,107,50.000,40.844,58.904
+strict,"Cryptic, seen in holo (strict)",3,75,214,157,73.364,65.740,80.570
+strict,"Cryptic, seen in holo (strict)",5,75,214,185,86.449,79.565,92.558
+rest,"Cryptic, seen in neither",1,249,734,311,42.371,37.077,47.857
+rest,"Cryptic, seen in neither",3,249,734,425,57.902,52.800,63.082
+rest,"Cryptic, seen in neither",5,249,734,509,69.346,64.528,73.967
+cryptic,All cryptic,1,324,948,418,44.093,39.363,48.832
+cryptic,All cryptic,3,324,948,582,61.392,56.774,65.917
+cryptic,All cryptic,5,324,948,694,73.207,68.962,77.288
+flexible,Flexible,1,68,211,133,63.033,53.968,71.429
+flexible,Flexible,3,68,211,156,73.934,64.246,82.632
+flexible,Flexible,5,68,211,167,79.147,71.427,86.321
+rigid,Rigid,1,106,301,230,76.412,69.611,82.692
+rigid,Rigid,3,106,301,252,83.721,78.523,88.891
+rigid,Rigid,5,106,301,277,92.027,88.435,95.115

@@ -1,0 +1,5 @@
+,residues_n,residues_touch,residues_touch_exp,residues_prec,residues_prec_exp,residues_recall,residues_enrichment,residues_shell4.5A_n,residues_shell4.5A_touch,residues_shell4.5A_touch_exp,residues_shell4.5A_prec,residues_shell4.5A_prec_exp,residues_shell4.5A_recall,residues_shell4.5A_enrichment
+Rigid,1798.000,93.419,68.514,52.574,21.696,36.584,2.423,1798.000,93.471,89.490,54.936,43.856,36.584,1.253
+Flexible,1103.000,91.971,59.521,47.738,19.110,33.654,2.498,1103.000,92.055,83.620,51.443,40.177,33.654,1.280
+Cryptic,3126.000,93.175,65.747,48.823,20.580,41.013,2.372,3126.000,93.205,87.283,51.118,40.474,41.013,1.263
+All pockets,6027.000,93.028,65.437,49.805,20.644,38.345,2.413,6027.000,93.075,87.274,52.365,41.429,38.345,1.264

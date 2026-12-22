@@ -1,0 +1,9 @@
+case_id: Clu10302_Apo2YA4_ChA_Holo2YA6_ChA_LigDAN_1777
+cristal holo: 2YA6 cadena A
+ligando: DAN1777 (20 atomos pesados)
+secuencia dada a Boltz: holo (2YA6)
+residuos del sitio (19): ARG332 ILE333 ARG351 ASP357 ILE401 ASP402 ASP419 PHE421 ILE427 PHE428 PHE550 TYR575 LEU583 GLN587 GLU632 ARG648 TYR680 ARG706 TYR737
+
+acetate: RMSD alineamiento 0.40 A, identidad 1.00, min_dist sonda-ligando 0.30 A
+phenol: RMSD alineamiento 0.33 A, identidad 1.00, min_dist sonda-ligando 0.33 A
+ethanol: RMSD alineamiento 0.43 A, identidad 1.00, min_dist sonda-ligando 0.30 A

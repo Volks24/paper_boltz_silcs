@@ -1,0 +1,9 @@
+case_id: Clu10085_Apo1T45_ChA_Holo1T46_ChA_LigSTI_3
+cristal holo: 1T46 cadena A
+ligando: STI3 (37 atomos pesados)
+secuencia dada a Boltz: apo (1T45)
+residuos del sitio (25): LEU595 VAL603 ALA621 VAL622 LYS623 GLU640 VAL643 LEU644 LEU647 VAL654 VAL668 THR670 GLU671 TYR672 CYS673 GLY676 LEU783 ILE789 HIS790 ARG791 LEU799 ILE808 CYS809 ASP810 PHE811
+
+acetate: RMSD alineamiento 0.64 A, identidad 1.00, min_dist sonda-ligando 0.57 A
+phenol: RMSD alineamiento 0.70 A, identidad 1.00, min_dist sonda-ligando 0.54 A
+ethanol: RMSD alineamiento 0.69 A, identidad 1.00, min_dist sonda-ligando 1.01 A

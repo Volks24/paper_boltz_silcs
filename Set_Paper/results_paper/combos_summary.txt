@@ -1,0 +1,39 @@
+CLASIFICACION NUEVA
+sondas solas: 42.1 - 66.2 %
+pares:        58.8 - 78.5 %
+
+mejores pares:
+  Acetate + Phenol                   78.5  (gain +12.2)
+  Acetate + Acetamide                76.6  (gain +10.1)
+  Acetate + Benzene                  75.7  (gain +9.6)
+  Acetate + Acetonitrile             75.7  (gain +9.4)
+
+ganancia media sobre la mejor sonda del par, por bolsillo:
+  Rigid     +6.3 pp
+  Flexible  +9.2 pp
+  Cryptic   +9.7 pp
+
+control 2 muestras de la misma sonda (All):
+  Acetate ×2 samples           69.3
+  Acetamide ×2 samples         67.9
+  Acetonitrile ×2 samples      66.8
+  Phenol ×2 samples            60.7
+  Ethanol ×2 samples           60.2
+  Isopropanol ×2 samples       59.7
+  Methylammonium ×2 samples    52.8
+  Benzene ×2 samples           47.8
+
+mejores trios:
+  Acetate + Acetamide + Phenol                     83.0  (vs mejor par +4.3)
+  Acetate + Phenol + Methylammonium                82.1  (vs mejor par +3.6)
+  Acetate + Acetamide + Benzene                    81.5  (vs mejor par +5.2)
+
+curva acumulada (agregado codicioso):
+  1 sondas  (+acetate        ) 66.2 %
+  2 sondas  (+phenol         ) 78.5 %
+  3 sondas  (+acetamide      ) 83.0 %
+  4 sondas  (+methylammonium ) 84.9 %
+  5 sondas  (+acetonitrile   ) 85.9 %
+  6 sondas  (+ethanol        ) 86.6 %
+  7 sondas  (+benzene        ) 87.0 %
+  8 sondas  (+isopropanol    ) 87.1 %

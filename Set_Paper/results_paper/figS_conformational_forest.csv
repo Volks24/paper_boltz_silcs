@@ -1,0 +1,31 @@
+pocket,probe,measure,n,median,q1,q3,p,sig
+Rigid,Ethanol,Combined,132,3.216,-8.387,15.241,0.036,*
+Rigid,Ethanol,Backbone,132,1.795,-8.060,11.463,0.171,
+Rigid,Ethanol,Side chains,132,1.586,-6.819,13.401,0.099,
+Rigid,Ethanol,χ1,132,7.933,-13.318,26.385,0.016,*
+Rigid,Ethanol,φ/ψ,132,3.238,-10.356,13.351,0.269,
+Rigid,Phenol,Combined,114,5.099,-8.860,15.130,0.032,*
+Rigid,Phenol,Backbone,114,1.681,-6.476,13.444,0.155,
+Rigid,Phenol,Side chains,114,1.658,-6.942,16.513,0.094,
+Rigid,Phenol,χ1,114,8.282,-9.534,24.481,0.007,**
+Rigid,Phenol,φ/ψ,114,2.304,-10.166,12.908,0.287,
+Flexible,Ethanol,Combined,76,-0.046,-12.020,19.092,0.323,
+Flexible,Ethanol,Backbone,76,0.603,-11.164,12.926,0.475,
+Flexible,Ethanol,Side chains,76,2.633,-13.428,17.264,0.263,
+Flexible,Ethanol,χ1,76,-0.477,-27.298,35.841,0.472,
+Flexible,Ethanol,φ/ψ,76,3.506,-12.043,22.246,0.232,
+Flexible,Phenol,Combined,83,0.153,-15.265,21.874,0.479,
+Flexible,Phenol,Backbone,83,1.567,-13.198,17.261,0.666,
+Flexible,Phenol,Side chains,83,2.337,-11.594,18.254,0.241,
+Flexible,Phenol,χ1,83,3.984,-31.991,35.777,0.406,
+Flexible,Phenol,φ/ψ,83,-0.160,-12.247,16.260,0.592,
+Cryptic,Ethanol,Combined,224,9.250,-6.847,30.740,0.000,***
+Cryptic,Ethanol,Backbone,224,7.068,-8.359,39.138,0.000,***
+Cryptic,Ethanol,Side chains,224,9.227,-4.077,33.486,0.000,***
+Cryptic,Ethanol,χ1,224,12.817,-12.928,43.177,0.000,***
+Cryptic,Ethanol,φ/ψ,224,5.693,-13.423,29.725,0.000,***
+Cryptic,Phenol,Combined,233,9.991,-7.294,29.959,0.000,***
+Cryptic,Phenol,Backbone,233,10.260,-8.642,37.428,0.000,***
+Cryptic,Phenol,Side chains,233,10.167,-8.284,35.010,0.000,***
+Cryptic,Phenol,χ1,233,10.250,-13.198,39.974,0.000,***
+Cryptic,Phenol,φ/ψ,233,6.147,-16.342,32.148,0.001,***

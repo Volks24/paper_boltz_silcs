@@ -1,0 +1,82 @@
+probe,conc,metric,auc,lo,hi,n,n_pos
+Acetamide,1,probe pLDDT,0.6621,0.5718,0.7432,170,114
+Acetamide,1,probe interface PAE,0.6516,0.5672,0.7317,170,114
+Acetamide,1,probe chain ipTM,0.6916,0.6047,0.7725,170,114
+Acetamide,3,probe pLDDT,0.6973,0.6488,0.7444,510,178
+Acetamide,3,probe interface PAE,0.6833,0.6324,0.7312,510,178
+Acetamide,3,probe chain ipTM,0.7119,0.6649,0.7569,510,178
+Acetamide,5,probe pLDDT,0.7388,0.7047,0.7735,850,243
+Acetamide,5,probe interface PAE,0.7030,0.6633,0.7412,848,243
+Acetamide,5,probe chain ipTM,0.7153,0.6744,0.7547,850,243
+Acetate,1,probe pLDDT,0.7158,0.6373,0.7895,202,131
+Acetate,1,probe interface PAE,0.7276,0.6575,0.7962,202,131
+Acetate,1,probe chain ipTM,0.7756,0.7086,0.8355,202,131
+Acetate,3,probe pLDDT,0.6797,0.6360,0.7210,606,234
+Acetate,3,probe interface PAE,0.6682,0.6233,0.7126,606,234
+Acetate,3,probe chain ipTM,0.7369,0.6936,0.7768,606,234
+Acetate,5,probe pLDDT,0.7366,0.7023,0.7669,1010,288
+Acetate,5,probe interface PAE,0.7108,0.6732,0.7479,1009,288
+Acetate,5,probe chain ipTM,0.7675,0.7345,0.8017,1010,288
+Acetonitrile,1,probe pLDDT,0.6455,0.5661,0.7233,191,113
+Acetonitrile,1,probe interface PAE,0.5924,0.5034,0.6756,191,113
+Acetonitrile,1,probe chain ipTM,0.6385,0.5571,0.7190,191,113
+Acetonitrile,3,probe pLDDT,0.5827,0.5359,0.6294,573,221
+Acetonitrile,3,probe interface PAE,0.5384,0.4890,0.5848,572,221
+Acetonitrile,3,probe chain ipTM,0.5903,0.5443,0.6334,573,221
+Acetonitrile,5,probe pLDDT,0.6595,0.6231,0.6942,955,275
+Acetonitrile,5,probe interface PAE,0.5730,0.5345,0.6139,955,275
+Acetonitrile,5,probe chain ipTM,0.6222,0.5830,0.6577,955,275
+Benzene,1,probe pLDDT,0.6541,0.5750,0.7324,180,81
+Benzene,1,probe interface PAE,0.5489,0.4647,0.6357,180,81
+Benzene,1,probe chain ipTM,0.5368,0.4529,0.6238,180,81
+Benzene,3,probe pLDDT,0.7138,0.6693,0.7579,540,157
+Benzene,3,probe interface PAE,0.7266,0.6784,0.7768,540,157
+Benzene,3,probe chain ipTM,0.7361,0.6859,0.7829,540,157
+Benzene,5,probe pLDDT,0.7198,0.6826,0.7564,900,212
+Benzene,5,probe interface PAE,0.7110,0.6670,0.7515,894,212
+Benzene,5,probe chain ipTM,0.7141,0.6715,0.7551,900,212
+Ethanol,1,probe pLDDT,0.6225,0.5467,0.7011,201,99
+Ethanol,1,probe interface PAE,0.5213,0.4402,0.6010,201,99
+Ethanol,1,probe chain ipTM,0.5547,0.4747,0.6323,201,99
+Ethanol,3,probe pLDDT,0.6558,0.6114,0.6989,603,183
+Ethanol,3,probe interface PAE,0.5502,0.4978,0.5976,603,183
+Ethanol,3,probe chain ipTM,0.5702,0.5216,0.6181,603,183
+Ethanol,5,probe pLDDT,0.7293,0.6976,0.7621,1005,229
+Ethanol,5,probe interface PAE,0.6174,0.5787,0.6555,1004,229
+Ethanol,5,probe chain ipTM,0.6398,0.6002,0.6769,1005,229
+Isopropanol,1,probe pLDDT,0.6866,0.6020,0.7618,174,85
+Isopropanol,1,probe interface PAE,0.6159,0.5306,0.6987,174,85
+Isopropanol,1,probe chain ipTM,0.6710,0.5956,0.7536,174,85
+Isopropanol,3,probe pLDDT,0.6770,0.6257,0.7259,522,150
+Isopropanol,3,probe interface PAE,0.6555,0.6044,0.7065,522,150
+Isopropanol,3,probe chain ipTM,0.6712,0.6201,0.7210,522,150
+Isopropanol,5,probe pLDDT,0.7358,0.6958,0.7703,870,198
+Isopropanol,5,probe interface PAE,0.6440,0.6001,0.6872,870,198
+Isopropanol,5,probe chain ipTM,0.6456,0.6001,0.6921,870,198
+Methylammonium,1,probe pLDDT,0.5646,0.4793,0.6502,173,71
+Methylammonium,1,probe interface PAE,0.5452,0.4571,0.6321,173,71
+Methylammonium,1,probe chain ipTM,0.5617,0.4725,0.6460,173,71
+Methylammonium,3,probe pLDDT,0.7289,0.6775,0.7738,519,104
+Methylammonium,3,probe interface PAE,0.6072,0.5450,0.6714,519,104
+Methylammonium,3,probe chain ipTM,0.6522,0.5902,0.7095,519,104
+Methylammonium,5,probe pLDDT,0.7950,0.7605,0.8287,865,148
+Methylammonium,5,probe interface PAE,0.6599,0.6141,0.7051,864,148
+Methylammonium,5,probe chain ipTM,0.6621,0.6131,0.7125,865,148
+Phenol,1,probe pLDDT,0.6005,0.5168,0.6873,169,87
+Phenol,1,probe interface PAE,0.5353,0.4479,0.6254,169,87
+Phenol,1,probe chain ipTM,0.5492,0.4600,0.6352,169,87
+Phenol,3,probe pLDDT,0.6398,0.5919,0.6859,507,170
+Phenol,3,probe interface PAE,0.6787,0.6285,0.7268,506,170
+Phenol,3,probe chain ipTM,0.7086,0.6636,0.7538,507,170
+Phenol,5,probe pLDDT,0.7306,0.6947,0.7655,845,210
+Phenol,5,probe interface PAE,0.7377,0.7000,0.7763,844,210
+Phenol,5,probe chain ipTM,0.7429,0.7057,0.7784,845,210
+All probes,1,probe pLDDT,0.6423,0.6143,0.6715,1460,781
+All probes,1,probe interface PAE,0.5935,0.5642,0.6207,1460,781
+All probes,1,probe chain ipTM,0.6085,0.5799,0.6381,1460,781
+All probes,3,probe pLDDT,0.6661,0.6498,0.6829,4380,1397
+All probes,3,probe interface PAE,0.6226,0.6055,0.6398,4378,1397
+All probes,3,probe chain ipTM,0.6459,0.6289,0.6638,4380,1397
+All probes,5,probe pLDDT,0.7227,0.7103,0.7347,7300,1803
+All probes,5,probe interface PAE,0.6577,0.6437,0.6715,7288,1803
+All probes,5,probe chain ipTM,0.6685,0.6541,0.6822,7300,1803

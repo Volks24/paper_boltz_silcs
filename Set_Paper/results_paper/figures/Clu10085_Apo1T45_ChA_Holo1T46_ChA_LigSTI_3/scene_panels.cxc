@@ -1,0 +1,48 @@
+# Clu10085_Apo1T45_ChA_Holo1T46_ChA_LigSTI_3 - generado por scripts/figure_panels.py
+set bgColor white
+open crystal.pdb name crystal
+open model_acetate.pdb name acetate
+open model_phenol.pdb name phenol
+open model_ethanol.pdb name ethanol
+hide #* atoms
+hide #* cartoons
+hide #* ribbons
+hide #* surfaces
+hide #* pseudobonds
+lighting soft
+graphics silhouettes false
+show #1 cartoons
+color #1 #9aa6b2 cartoons
+transparency #1 40 cartoons
+show #1/A:595,603,621,622,623,640,643,644,647,654,668,670,671,672,673,676,783,789,790,791,799,808,809,810,811 atoms
+style #1/A:595,603,621,622,623,640,643,644,647,654,668,670,671,672,673,676,783,789,790,791,799,808,809,810,811 stick
+color #1/A:595,603,621,622,623,640,643,644,647,654,668,670,671,672,673,676,783,789,790,791,799,808,809,810,811 #59646f
+size #1/A:595,603,621,622,623,640,643,644,647,654,668,670,671,672,673,676,783,789,790,791,799,808,809,810,811 stickRadius 0.09
+show #1/A:3 atoms
+style #1/A:3 stick
+color #1/A:3 #2b2b2b
+size #1/A:3 stickRadius 0.26
+view #1/A:3 pad 0.25
+clip off
+save panel_crystal.png width 1400 supersample 3 transparentBackground false
+hide #1 cartoons
+hide #1/A:595,603,621,622,623,640,643,644,647,654,668,670,671,672,673,676,783,789,790,791,799,808,809,810,811 atoms
+color #1/A:3 #7a828a
+size #1/A:3 stickRadius 0.22
+transparency #1/A:3 10 atoms
+show #2 cartoons
+color #2 #9aa6b2 cartoons
+transparency #2 52 cartoons
+show #2/B,C,D,E,F,G,H,I,J,K atoms
+style #2/B,C,D,E,F,G,H,I,J,K ball
+color #2/B,C,D,E,F,G,H,I,J,K #2a78d6
+size #2/B,C,D,E,F,G,H,I,J,K ballScale 0.30 stickRadius 0.22
+show #3/B,C,D,E,F,G,H,I,J,K atoms
+style #3/B,C,D,E,F,G,H,I,J,K ball
+color #3/B,C,D,E,F,G,H,I,J,K #eda100
+size #3/B,C,D,E,F,G,H,I,J,K ballScale 0.30 stickRadius 0.22
+show #4/B,C,D,E,F,G,H,I,J,K atoms
+style #4/B,C,D,E,F,G,H,I,J,K ball
+color #4/B,C,D,E,F,G,H,I,J,K #008300
+size #4/B,C,D,E,F,G,H,I,J,K ballScale 0.30 stickRadius 0.22
+save panel_prediction.png width 1400 supersample 3 transparentBackground false
