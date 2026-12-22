@@ -1,0 +1,21 @@
+# Analysis environment for the AISM / Boltz-2 probe pipeline
+# (Set_Replicas/scripts and Set_Paper/scripts).
+#
+#   conda env create -f environment.yml
+#   conda activate aism-boltz2
+#
+# Python package versions are those of the environment the analysis was run with.
+# Boltz-2 itself (structure prediction) runs in its own GPU environment:
+#   pip install boltz==2.2.0
+# Step 5 (05_crystal_interactions.py) also needs the Interactions-search
+# package; its path is set under `interactions.repo` in Set_Replicas/config/*.yaml.
+name: aism-boltz2
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.13
+  - openbabel>=3.1          # Interactions-search (step 5); conda only
+  - pip
+  - pip:
+      - -r requirements.txt

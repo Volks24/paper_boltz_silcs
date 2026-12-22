@@ -1,0 +1,50 @@
+# Configuracion del pipeline Boltz + sondas para Set_Dinamicas.
+# 28 pares apo/holo (+ 3 variantes dimericas) x 3 sondas tipo SILCS/MDmix:
+# phenol (IPH), acetate (ACT) y phenolacetate (IPH + ACT en la misma corrida).
+# Boltz recibio la secuencia observada de la cadena A del cristal APO; se compara
+# contra el cristal HOLO. 1 copia de cada sonda, 5 muestras de difusion.
+# Rutas relativas a la carpeta de este archivo (Set_Replicas/config/).
+
+# La carpeta NO termina en _x<n>, asi que las copias salen del nombre de la corrida (= 1).
+prediction_roots:
+  - ../Set_Dinamicas/boltz_out_dinamicas
+
+seq_states: [apo]
+
+# Cristales de referencia: se comparte la carpeta con los otros sets para no bajar dos veces.
+references_dir: ../../data/references/holo
+apo_references_dir: ../../data/references/apo
+rcsb_url: https://files.rcsb.org/download/{pdb_id}.cif
+
+results_dir: ../results_dinamicas
+
+# Clasificacion de bolsillos: solo cubre 15 de los 31 sistemas (14 cryptic, 1 flexible);
+# los 9 apo nuevos (Clu9000001-9) y otros 7 no estan. Los pasos 1-3 no la usan; los de
+# analisis si, y ahi hay que decidir si se clasifica el resto o si este set va sin ese corte.
+pocket_classification: "../clasification/resumen_sistemas_clasificacion(2).csv"
+pocket_classes: [rigid, flexible, cryptic]
+
+# Medicion (paso 3) - identica a apo.yaml/holo.yaml para que los sets sean comparables
+site_cutoff: 7.0          # residuos holo con algun atomo pesado a <= X A del ligando = sitio
+contact_cutoff: 4.0       # sonda "en el sitio" si algun atomo esta a <= X A de un residuo del sitio
+hit_cutoffs: [2.5]        # umbrales sonda-ligando (distancia minima) para el resumen
+min_aligned_ca: 10        # minimo de CA alineados para aceptar la superposicion
+n_workers: 8
+
+# Muestras de Boltz a analizar en los pasos 4, 6 y 7 (model_0 = la de mayor confidence_score).
+# El paso 1 indexa las 5 igual, para poder mirar variabilidad entre muestras.
+models: [0]
+
+qc:
+  lig_match_ok: [exact, exact_otherchain, remediated, remediated_otherchain]
+  max_align_rmsd: 2.0
+  min_seq_identity: 0.9
+hit_cutoff_main: 2.5      # umbral principal de "acierto" para AUC y curvas
+
+interactions:
+  repo: ../../Interactions-search
+  config: ../../config/interactions_search.yml
+  ccd_api: https://data.rcsb.org/rest/v1/core/chemcomp/{comp_id}
+  timeout_s: 600
+
+match_distance: 1.5

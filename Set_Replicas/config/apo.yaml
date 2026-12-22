@@ -1,0 +1,54 @@
+# Configuracion del pipeline Boltz + sondas para Set_Replicas, set APO
+# (Boltz recibio la secuencia del cristal apo; se compara contra el cristal holo).
+# Rutas relativas a la carpeta de este archivo (Set_Replicas/config/).
+
+# Carpetas con salidas de Boltz (cada una contiene boltz_results_*/predictions/<run>/).
+# Las copias de sonda salen del sufijo _x<n> de la carpeta.
+prediction_roots:
+  - ../Apo/boltz_out_set1_x1
+  - ../Apo/boltz_out_set2_x1
+  - ../Apo/boltz_out_set1_x3
+  - ../Apo/boltz_out_set1_x5
+  - ../Apo/boltz_out_set2_x3
+  - ../Apo/boltz_out_set2_x5
+
+# Estados de secuencia a analizar (de que cristal salio la secuencia dada a Boltz).
+seq_states: [apo]
+
+# Cristales holo descargados de RCSB (mmCIF). Por ahora se reusan los ya bajados en Boltz/.
+references_dir: ../../data/references/holo
+apo_references_dir: ../../data/references/apo   # cristales apo (compare_crystals.py)
+rcsb_url: https://files.rcsb.org/download/{pdb_id}.cif
+
+results_dir: ../results_apo
+
+# Clasificacion de bolsillos por sistema (columna 'system' = case_id, 'classification').
+pocket_classification: "../clasification/resumen_sistemas_clasificacion(2).csv"
+pocket_classes: [rigid, flexible, cryptic]   # orden en tablas y figuras; el resto se excluye
+
+# Medicion (paso 3)
+site_cutoff: 7.0          # residuos holo con algun atomo pesado a <= X A del ligando = sitio
+contact_cutoff: 4.0       # sonda "en el sitio" si algun atomo esta a <= X A de un residuo del sitio
+hit_cutoffs: [2.5]          # umbrales sonda-ligando (distancia minima) para el resumen
+min_aligned_ca: 10        # minimo de CA alineados para aceptar la superposicion
+n_workers: 8
+
+# Muestras de Boltz a analizar en los pasos 4, 6 y 7 (model_0 = la de mayor confidence_score).
+models: [0]
+
+# Control de calidad para el analisis (paso 4)
+qc:
+  lig_match_ok: [exact, exact_otherchain, remediated, remediated_otherchain]
+  max_align_rmsd: 2.0
+  min_seq_identity: 0.9
+hit_cutoff_main: 2.0      # umbral principal de "acierto" para AUC y curvas
+
+# Interacciones proteina-ligando (paso 5) con Interactions-search
+interactions:
+  repo: ../../Interactions-search            # se usa su src/ (no el paquete instalado en el entorno)
+  config: ../../config/interactions_search.yml
+  ccd_api: https://data.rcsb.org/rest/v1/core/chemcomp/{comp_id}
+  timeout_s: 600
+
+# %TI / %PS (paso 7): distancia sitio de sonda <-> atomo del ligando que hace la interaccion
+match_distance: 1.5
