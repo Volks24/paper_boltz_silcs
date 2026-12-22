@@ -1,0 +1,119 @@
+# Copia de Interactions-search/Interacciones_variables.yml (commit 7aa27c6) para este proyecto.
+# Cambios: ligand_plot, vmd_output, cumulative_output y volume_plot en No (sin PNG/TCL ni CSV acumulados)
+# e interaction_coord: 'ligand' (X,Y,Z = atomo o centroide del ligando, para comparar con las sondas).
+options:
+  ligand_plot: 'No'
+  vmd_output: 'No'
+  cumulative_output: 'No'   # agrega cada par receptor-ligando a Interactions_close.csv y CM_all.csv
+  interaction_coord: 'ligand'   # coordenada X,Y,Z que se agrega a los CSV de interacciones
+                                 # (_all/_threshold/_true): 'receptor', 'ligand' o 'center' (punto medio)
+  volume_plot: 'No'            # genera un PNG de dispersión 3D (átomos + vértices de la
+                                 # envolvente convexa) del sitio activo completo y de cada
+                                 # pocket hidrofóbico validado
+  bias: 'No'                    # genera <rec>_<lig>.bpf (bias probe file para GOLD) y
+                                 # <rec>_<lig>_bias.pdb (mismos puntos, dummy atoms para ver en VMD)
+                                 # con los aceptores/donores/centroides de anillos aromáticos del ligando
+  bias_validated_only: 'No'     # 'No' (default): todos los hot-points químicos del ligando.
+                                 # 'Yes': solo los que forman una interacción validada (Interaction == 'Yes')
+
+distancias:
+  Distances_Hidrogen_Bonds: 3.2
+  Distances_Aromatic: 5.5
+  Distances_Hidrofobica: 4.0
+  Hydrogen_Bond_Search_Distance: 4.0  # candidatos H-bond; nunca limita el cutoff final si este es mayor
+  Distances_Salt_Bridge: 4.0         # Å — compartido entre ligando, probe y entorno de hotspots
+  Distances_Pi_Cation: 5.0           # Å — compartido entre ligando y probe
+  Probe_Clash_Distance: 2.5          # Å — choques de sondas; independiente de grid_clash
+  centroid_distance: 12   # Å — radio de búsqueda del sitio activo (ahora sí se usa)
+  Distances_C_Simple : 1.54
+  Distances_C_Doble : 2.56
+
+angulos:
+  Angle_Hidrogen_Bonds_Min: 100   # ° — ángulo mínimo Donor-Aceptor-Antecedente
+  Angle_Hidrogen_Bonds_Max: 180   # ° — tope real: angle_three_points nunca supera 180°
+  Aromatic_Parallel_Max: 30       # ° — ángulo entre planos < este valor
+  Aromatic_TShaped_Min: 60        # ° — ángulo entre planos > este valor (hasta 90°)
+
+aromaticidad:
+  Ring_Planarity_RMSD_Max: 0.15   # Å — RMSD máximo al plano de mejor ajuste para
+                                  # considerar un anillo aromático (real ~0.01, silla ~0.25)
+
+pockets:
+  min_residues: 3            # mínimo de residuos distintos contactando el mismo fragmento del ligando
+  coverage_threshold: 0.5    # R (0-1) del vector resultante normalizado; R bajo = residuos distribuidos
+                              # alrededor del fragmento (pocket real), R alto = todos del mismo lado
+  density_radius: 5.0        # Å — radio de vecindad para Density_Score (densidad hidrofóbica local
+                              # estilo fpocket); más alto = cuenta vecinos más lejos, score más suave
+
+hotspot_pocket:              # modo --hotspots (pockets a partir de hotspots de dinámica)
+  link_distance: 4.0         # Å — hotspots cuyos centros están a menos de esto se agrupan en un mismo sitio
+  min_hotspots: 3            # sitios con menos hotspots no generan pocket
+  min_volume: 50.0           # Å³ — sitios con pocket (grilla enterrada) más chico se descartan
+  residue_cutoff: 4.0        # Å — residuos con algún átomo pesado a menos de esto de un punto del hotspot
+  grid_spacing: 0.375        # Å — espaciado de la grilla (0.375 = AutoDock)
+  grid_clash: 2.6            # Å — puntos de grilla más cerca que esto de un átomo pesado se descartan
+  grid_buriedness: 0.4       # 0-1 — fracción mínima de rayos que chocan con la proteína (dentro de 10 Å)
+  grid_dg_threshold: -1.0    # kcal/mol — ΔG mínimo en algún .dx para asignar Best_Type (si no, 'none')
+
+acceptors:
+  ALA: [O]
+  GLY: [O]
+  ILE: [O]
+  LEU: [O]
+  PRO: [O]
+  VAL: [O]
+  PHE: [O]
+  TRP: [O]
+  TYR: [O,OH]
+  ASP: [O,OD1,OD2]
+  GLU: [O,OE1,OE2]
+  ARG: [O]
+  HIS: [O]
+  LYS: [O]
+  SER: [O,OG]
+  THR: [O,OG1]
+  CYS: [O]
+  MET: [O]
+  ASN: [O,OD1]
+  GLN: [O,OE1]
+  HID: [O,NE2]
+  HIE: [O,ND1]
+
+acceptors_antecedent:
+  TYR: {'OH':'CZ'}
+  ASP: {'OD1':'CG', 'OD2':'CG'}
+  GLU: {'OE1':'CD' ,'OE2':'CD' }
+  SER: {'OG':'CB'}
+  THR: {'OG1':'CB'}
+  ASN: {'OD1':'CG'}
+  GLN: {'OE1':'CD'}
+  HID: {}
+  HIE: {}
+
+donors:
+  ALA: [N]
+  GLY: [N]
+  ILE: [N]
+  LEU: [N]
+  PRO: [N] ## Ojo aca revisar pdb el Nh
+  VAL: [N]
+  PHE: [N]
+  TRP: [N,HE1,NE1]
+  TYR: [N,HH,OH]  # OH permite analizar cristales sin H explícitos
+  ASP: [N]
+  GLU: [N]
+  ARG: [N,HNE,HH11,HH12,HH21,HH22,HE,NE,NH1,NH2] ## ver bien esto
+  HIS: [N,ND1,NE2]
+  LYS: [N,HZ1,HZ2,HZ3,NZ]
+  SER: [N,HG,OG]
+  THR: [N,HG1,OG1]
+  CYS: [N]
+  MET: [N]
+  ASN: [N,HD21,HD22,ND,ND2]
+  GLN: [N,HE21,HE22,NE2]
+  HID: [N,HD1]
+  HIE: [N,HE2]
+  HIP: [HE2,HD1]
+
+special:
+  HEM: [FE , 1.59] # Fe central grupo hemo
