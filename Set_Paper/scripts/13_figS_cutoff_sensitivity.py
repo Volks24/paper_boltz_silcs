@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figura S del SI (seccion S2): sensibilidad de la deteccion del sitio al cutoff de distancia.
+"""Figura S3 del SI enviado (seccion S2): sensibilidad de la deteccion del sitio al cutoff de distancia.
 
 Muestra que el umbral de 2.5 A no fue elegido de forma arbitraria: la tasa de deteccion
 como funcion del cutoff tiene una meseta que empieza antes de 2.5 A, de modo que mover

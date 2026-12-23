@@ -32,7 +32,10 @@ Structure prediction used Boltz-2 v2.2.0 in a separate GPU environment
 ## Reproducing the tables and figures
 
 The scripts in `Set_Paper/scripts/` are numbered and named after what they
-produce (e.g. `02_table2_pocket.py` → Table 2). They read the intermediate
+produce (e.g. `02_table2_pocket.py` → Table 2). The full mapping from every table and
+figure of the submitted paper to the script and output file that produces it is in
+[TABLES.md](TABLES.md); some file names keep an earlier SI numbering, so use that mapping
+rather than the file names. They read the intermediate
 results of the pipeline (`Set_Replicas/results_*`), which are too large for
 GitHub and will be archived on Zenodo.
 

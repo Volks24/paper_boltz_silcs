@@ -2,7 +2,7 @@
 """Complementariedad entre sondas, rehecha con la clasificacion nueva (Dic).
 
 Pares, trios y curva acumulada de sondas. Mismo criterio que
-Set_Replicas/scripts/probe_pairs.py (fuente de las Tables S5/S7) y probe_union.py (Figura S3):
+Set_Replicas/scripts/probe_pairs.py (fuente de las Tables S5/S6 del SI enviado) y probe_union.py (Figura S3):
 QC de config, corte 2.5 A, muestra 0 de Boltz, 1 copia, apo + holo juntos.
 Para cada combinacion entran solo los casos donde se corrieron todas sus sondas; la
 combinacion acierta si alguna de ellas acierta.

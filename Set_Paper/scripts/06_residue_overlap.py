@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Solapamiento sonda-ligando a nivel de residuo, rehecho con la clasificacion nueva (Dic).
 
-Era la Table 5 del cuerpo (nunca insertada en el documento). Para cada copia de sonda sobre el
+Table S10 del SI enviado (era Table 5 del cuerpo). Para cada copia de sonda sobre el
 ligando se miran los residuos de la proteina que toca y cuantos de esos residuos interactuan
 con el ligando del cristal, contra lo esperado al azar (hipergeometrica).
 

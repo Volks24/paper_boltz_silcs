@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tabla del SI (seccion S8, Table S19): AUC por prediccion sobre TODOS los casos.
+"""AUC por prediccion sobre TODOS los casos.
 
 Misma pregunta que la tabla por prediccion de 21_tableS_confidence_auc.py --- dice la metrica
 si la prediccion encontro el sitio? --- pero sin restringir a los pares caso-sonda corridos

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Figura S del SI (seccion S5): cercania relativa al holo, como forest plot.
+"""Figura del SI (seccion S5); NO quedo en el SI enviado: cercania relativa al holo, como forest plot.
 
-Hace visible de un vistazo lo que la Table S9 dice en numeros: el modelo se corre hacia la
+Hace visible de un vistazo lo que la Table S8 del SI enviado dice en numeros: el modelo se corre hacia la
 conformacion holo sobre todo en los bolsillos crypticos, y casi nada en los rigidos y
 flexibles. Un panel por tipo de bolsillo; en cada uno las cuatro medidas estructurales mas
 el score combinado, con etanol y fenol lado a lado.

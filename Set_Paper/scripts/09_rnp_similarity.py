@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Runs N' Poses: acierto segun la similitud con el entrenamiento de Boltz-2, como figura.
 
-Era la Table 6 del cuerpo. Dos cambios pedidos:
+Figura 4 del cuerpo y Table S11 del SI enviado (era Table 6 del cuerpo). Dos cambios pedidos:
   - se elimina el bin sim90_100 (solo 41 casos / 324 predicciones, el mas ruidoso de los cinco);
   - pasa de tabla a figura, con el estilo de la Figura S3.
 

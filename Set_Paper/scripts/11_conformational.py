@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Cuanto se parece el modelo al cristal holo y cuanto al apo, cuando la sonda encuentra el sitio.
 
-Rehace el analisis de las Tablas S8 y S9 (y del parrafo conformacional de la Discussion).
+Rehace el analisis de las Tablas S7 y S8 del SI enviado (y del parrafo conformacional de la Discussion).
+OJO: los archivos de salida conservan los nombres tableS8_/tableS9_ de una numeracion
+anterior del SI; ver TABLES.md.
 El script original NO esta en el proyecto: existia solo compare_crystals.py, que da RMSD pero
 no chi1 ni phi/psi y superpone contra cada cristal por separado. Aca se implementa lo que
 describe Methods, que es otra cosa:

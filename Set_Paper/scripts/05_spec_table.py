@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Especificidad quimica de la ubicacion de las sondas, rehecha con la clasificacion nueva (Dic).
 
-Era la Table 4 del cuerpo; pasa a suplementario. Observado vs azar (hipergeometrica) y
+Table S9 del SI enviado (era Table 4 del cuerpo). Observado vs azar (hipergeometrica) y
 enriquecimiento, por sonda y tipo de bolsillo, 1 copia, pares caso-sonda comunes a 1/3/5,
 apo + holo. Mismo criterio que
 Set_Replicas/scripts/summary_tables.py:specificity_common_tables() -> t30_chemical_specificity_pocket,

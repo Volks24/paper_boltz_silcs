@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figura S del SI (seccion S4): complementariedad entre pares de sondas, como heatmaps.
+"""Figura S6 del SI enviado (seccion S4): complementariedad entre pares de sondas, como heatmaps.
 
 Reemplaza la lectura de la tabla de 28 pares por dos matrices 8x8:
 

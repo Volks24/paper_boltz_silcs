@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Figura S3 rehecha con la clasificacion nueva (Dic): cobertura al combinar sondas.
+"""Figura S7 del SI enviado (el archivo se sigue llamando figS3_probe_union.png, de una
+numeracion anterior; ver TABLES.md): cobertura al combinar sondas.
 
 Dos paneles, las dos metricas con seleccion codiciosa (en cada paso se agrega la sonda que
 mas sube el valor global), 1 copia, muestra 0 de Boltz, apo + holo juntos:

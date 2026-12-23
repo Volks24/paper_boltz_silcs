@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figura S del SI (seccion S3): donde caen las copias de sonda al aumentar su numero.
+"""Figura S4 del SI enviado (seccion S3): donde caen las copias de sonda al aumentar su numero.
 
 Reemplaza la tabla de ocupancia por un grafico de barras apiladas. Muestra por que
 agregar copias da rendimientos decrecientes: el sitio se satura en 1-2 copias y las
