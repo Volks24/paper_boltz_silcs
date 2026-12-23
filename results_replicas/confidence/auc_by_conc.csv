@@ -1,0 +1,244 @@
+conc,probe,metric,label,n,n_hit,auc
+1,acetate,probe_plddt,probe pLDDT,94,63,0.5812
+1,acetate,probe_pae,probe interface PAE,94,63,0.4741
+1,acetate,iptm,ipTM,94,63,0.5732
+1,acetate,confidence_score,confidence score,94,63,0.5937
+1,acetate,complex_iplddt,complex ipLDDT,94,63,0.6475
+1,acetate,complex_ipde,complex iPDE,94,63,0.4741
+1,acetate,complex_plddt,complex pLDDT,94,63,0.5387
+1,acetate,complex_pde,complex PDE,94,63,0.4741
+1,acetate,ptm,pTM,94,63,0.5573
+1,acetamide,probe_plddt,probe pLDDT,89,55,0.5492
+1,acetamide,probe_pae,probe interface PAE,89,55,0.5845
+1,acetamide,iptm,ipTM,89,55,0.6337
+1,acetamide,confidence_score,confidence score,89,55,0.6877
+1,acetamide,complex_iplddt,complex ipLDDT,89,55,0.6607
+1,acetamide,complex_ipde,complex iPDE,89,55,0.5366
+1,acetamide,complex_plddt,complex pLDDT,89,55,0.6634
+1,acetamide,complex_pde,complex PDE,89,55,0.5936
+1,acetamide,ptm,pTM,89,55,0.6214
+1,phenol,probe_plddt,probe pLDDT,89,55,0.6684
+1,phenol,probe_pae,probe interface PAE,89,55,0.5765
+1,phenol,iptm,ipTM,89,55,0.6021
+1,phenol,confidence_score,confidence score,89,55,0.7430
+1,phenol,complex_iplddt,complex ipLDDT,89,55,0.7024
+1,phenol,complex_ipde,complex iPDE,89,55,0.5158
+1,phenol,complex_plddt,complex pLDDT,89,55,0.6642
+1,phenol,complex_pde,complex PDE,89,55,0.5591
+1,phenol,ptm,pTM,89,55,0.6211
+1,acetonitrile,probe_plddt,probe pLDDT,88,52,0.5892
+1,acetonitrile,probe_pae,probe interface PAE,88,52,0.4557
+1,acetonitrile,iptm,ipTM,88,52,0.5152
+1,acetonitrile,confidence_score,confidence score,88,52,0.6076
+1,acetonitrile,complex_iplddt,complex ipLDDT,88,52,0.6725
+1,acetonitrile,complex_ipde,complex iPDE,88,52,0.4279
+1,acetonitrile,complex_plddt,complex pLDDT,88,52,0.6138
+1,acetonitrile,complex_pde,complex PDE,88,52,0.5513
+1,acetonitrile,ptm,pTM,88,52,0.5660
+1,isopropanol,probe_plddt,probe pLDDT,87,43,0.6718
+1,isopropanol,probe_pae,probe interface PAE,87,43,0.6723
+1,isopropanol,iptm,ipTM,87,43,0.7442
+1,isopropanol,confidence_score,confidence score,87,43,0.7492
+1,isopropanol,complex_iplddt,complex ipLDDT,87,43,0.6699
+1,isopropanol,complex_ipde,complex iPDE,87,43,0.5980
+1,isopropanol,complex_plddt,complex pLDDT,87,43,0.6247
+1,isopropanol,complex_pde,complex PDE,87,43,0.5090
+1,isopropanol,ptm,pTM,87,43,0.4791
+1,ethanol,probe_plddt,probe pLDDT,96,46,0.6048
+1,ethanol,probe_pae,probe interface PAE,96,46,0.4837
+1,ethanol,iptm,ipTM,96,46,0.5346
+1,ethanol,confidence_score,confidence score,96,46,0.6648
+1,ethanol,complex_iplddt,complex ipLDDT,96,46,0.7593
+1,ethanol,complex_ipde,complex iPDE,96,46,0.3904
+1,ethanol,complex_plddt,complex pLDDT,96,46,0.6896
+1,ethanol,complex_pde,complex PDE,96,46,0.5976
+1,ethanol,ptm,pTM,96,46,0.6757
+1,benzene,probe_plddt,probe pLDDT,91,41,0.6400
+1,benzene,probe_pae,probe interface PAE,91,41,0.5663
+1,benzene,iptm,ipTM,91,41,0.5620
+1,benzene,confidence_score,confidence score,91,41,0.6344
+1,benzene,complex_iplddt,complex ipLDDT,91,41,0.6507
+1,benzene,complex_ipde,complex iPDE,91,41,0.4971
+1,benzene,complex_plddt,complex pLDDT,91,41,0.6724
+1,benzene,complex_pde,complex PDE,91,41,0.4388
+1,benzene,ptm,pTM,91,41,0.5427
+1,methylammonium,probe_plddt,probe pLDDT,89,38,0.4309
+1,methylammonium,probe_pae,probe interface PAE,89,38,0.3594
+1,methylammonium,iptm,ipTM,89,38,0.3860
+1,methylammonium,confidence_score,confidence score,89,38,0.4933
+1,methylammonium,complex_iplddt,complex ipLDDT,89,38,0.5312
+1,methylammonium,complex_ipde,complex iPDE,89,38,0.3633
+1,methylammonium,complex_plddt,complex pLDDT,89,38,0.5929
+1,methylammonium,complex_pde,complex PDE,89,38,0.5209
+1,methylammonium,ptm,pTM,89,38,0.5405
+1,all,probe_plddt,probe pLDDT,723,393,0.6039
+1,all,probe_pae,probe interface PAE,723,393,0.5233
+1,all,iptm,ipTM,723,393,0.5594
+1,all,confidence_score,confidence score,723,393,0.6359
+1,all,complex_iplddt,complex ipLDDT,723,393,0.6504
+1,all,complex_ipde,complex iPDE,723,393,0.4759
+1,all,complex_plddt,complex pLDDT,723,393,0.6253
+1,all,complex_pde,complex PDE,723,393,0.5118
+1,all,ptm,pTM,723,393,0.5746
+3,acetate,probe_plddt,probe pLDDT,261,106,0.6429
+3,acetate,probe_pae,probe interface PAE,261,106,0.6254
+3,acetate,iptm,ipTM,261,106,0.5410
+3,acetate,confidence_score,confidence score,261,106,0.5414
+3,acetate,complex_iplddt,complex ipLDDT,261,106,0.5195
+3,acetate,complex_ipde,complex iPDE,261,106,0.4680
+3,acetate,complex_plddt,complex pLDDT,261,106,0.5326
+3,acetate,complex_pde,complex PDE,261,106,0.5250
+3,acetate,ptm,pTM,261,106,0.5191
+3,acetamide,probe_plddt,probe pLDDT,222,79,0.6683
+3,acetamide,probe_pae,probe interface PAE,222,79,0.6211
+3,acetamide,iptm,ipTM,222,79,0.5112
+3,acetamide,confidence_score,confidence score,222,79,0.5296
+3,acetamide,complex_iplddt,complex ipLDDT,222,79,0.5382
+3,acetamide,complex_ipde,complex iPDE,222,79,0.4884
+3,acetamide,complex_plddt,complex pLDDT,222,79,0.5207
+3,acetamide,complex_pde,complex PDE,222,79,0.4902
+3,acetamide,ptm,pTM,222,79,0.5280
+3,phenol,probe_plddt,probe pLDDT,165,60,0.6548
+3,phenol,probe_pae,probe interface PAE,165,60,0.6643
+3,phenol,iptm,ipTM,165,60,0.6102
+3,phenol,confidence_score,confidence score,165,60,0.6057
+3,phenol,complex_iplddt,complex ipLDDT,165,60,0.5605
+3,phenol,complex_ipde,complex iPDE,165,60,0.5440
+3,phenol,complex_plddt,complex pLDDT,165,60,0.5500
+3,phenol,complex_pde,complex PDE,165,60,0.5521
+3,phenol,ptm,pTM,165,60,0.5760
+3,ethanol,probe_plddt,probe pLDDT,252,87,0.6218
+3,ethanol,probe_pae,probe interface PAE,252,87,0.5102
+3,ethanol,iptm,ipTM,252,87,0.4836
+3,ethanol,confidence_score,confidence score,252,87,0.5109
+3,ethanol,complex_iplddt,complex ipLDDT,252,87,0.5056
+3,ethanol,complex_ipde,complex iPDE,252,87,0.4596
+3,ethanol,complex_plddt,complex pLDDT,252,87,0.5353
+3,ethanol,complex_pde,complex PDE,252,87,0.4652
+3,ethanol,ptm,pTM,252,87,0.4917
+3,acetonitrile,probe_plddt,probe pLDDT,198,77,0.6276
+3,acetonitrile,probe_pae,probe interface PAE,198,77,0.5540
+3,acetonitrile,iptm,ipTM,198,77,0.5362
+3,acetonitrile,confidence_score,confidence score,198,77,0.6172
+3,acetonitrile,complex_iplddt,complex ipLDDT,198,77,0.5420
+3,acetonitrile,complex_ipde,complex iPDE,198,77,0.4876
+3,acetonitrile,complex_plddt,complex pLDDT,198,77,0.5879
+3,acetonitrile,complex_pde,complex PDE,198,77,0.5374
+3,acetonitrile,ptm,pTM,198,77,0.5504
+3,isopropanol,probe_plddt,probe pLDDT,201,54,0.6766
+3,isopropanol,probe_pae,probe interface PAE,201,54,0.6563
+3,isopropanol,iptm,ipTM,201,54,0.5610
+3,isopropanol,confidence_score,confidence score,201,54,0.5913
+3,isopropanol,complex_iplddt,complex ipLDDT,201,54,0.5384
+3,isopropanol,complex_ipde,complex iPDE,201,54,0.5669
+3,isopropanol,complex_plddt,complex pLDDT,201,54,0.5635
+3,isopropanol,complex_pde,complex PDE,201,54,0.5323
+3,isopropanol,ptm,pTM,201,54,0.5488
+3,benzene,probe_plddt,probe pLDDT,207,61,0.6916
+3,benzene,probe_pae,probe interface PAE,207,61,0.7260
+3,benzene,iptm,ipTM,207,61,0.6260
+3,benzene,confidence_score,confidence score,207,61,0.6378
+3,benzene,complex_iplddt,complex ipLDDT,207,61,0.5797
+3,benzene,complex_ipde,complex iPDE,207,61,0.6425
+3,benzene,complex_plddt,complex pLDDT,207,61,0.5568
+3,benzene,complex_pde,complex PDE,207,61,0.5921
+3,benzene,ptm,pTM,207,61,0.5332
+3,methylammonium,probe_plddt,probe pLDDT,192,38,0.7724
+3,methylammonium,probe_pae,probe interface PAE,192,38,0.5639
+3,methylammonium,iptm,ipTM,192,38,0.5505
+3,methylammonium,confidence_score,confidence score,192,38,0.6228
+3,methylammonium,complex_iplddt,complex ipLDDT,192,38,0.7038
+3,methylammonium,complex_ipde,complex iPDE,192,38,0.4859
+3,methylammonium,complex_plddt,complex pLDDT,192,38,0.6456
+3,methylammonium,complex_pde,complex PDE,192,38,0.5802
+3,methylammonium,ptm,pTM,192,38,0.5566
+3,all,probe_plddt,probe pLDDT,1698,562,0.6566
+3,all,probe_pae,probe interface PAE,1698,562,0.5964
+3,all,iptm,ipTM,1698,562,0.5193
+3,all,confidence_score,confidence score,1698,562,0.5525
+3,all,complex_iplddt,complex ipLDDT,1698,562,0.5307
+3,all,complex_ipde,complex iPDE,1698,562,0.4994
+3,all,complex_plddt,complex pLDDT,1698,562,0.5410
+3,all,complex_pde,complex PDE,1698,562,0.4931
+3,all,ptm,pTM,1698,562,0.5230
+5,acetate,probe_plddt,probe pLDDT,145,45,0.6913
+5,acetate,probe_pae,probe interface PAE,145,45,0.6914
+5,acetate,iptm,ipTM,145,45,0.5689
+5,acetate,confidence_score,confidence score,145,45,0.5244
+5,acetate,complex_iplddt,complex ipLDDT,145,45,0.4800
+5,acetate,complex_ipde,complex iPDE,145,45,0.4978
+5,acetate,complex_plddt,complex pLDDT,145,45,0.5022
+5,acetate,complex_pde,complex PDE,145,45,0.5139
+5,acetate,ptm,pTM,145,45,0.5000
+5,phenol,probe_plddt,probe pLDDT,110,25,0.7826
+5,phenol,probe_pae,probe interface PAE,110,25,0.7652
+5,phenol,iptm,ipTM,110,25,0.5435
+5,phenol,confidence_score,confidence score,110,25,0.5835
+5,phenol,complex_iplddt,complex ipLDDT,110,25,0.5200
+5,phenol,complex_ipde,complex iPDE,110,25,0.5129
+5,phenol,complex_plddt,complex pLDDT,110,25,0.5541
+5,phenol,complex_pde,complex PDE,110,25,0.5224
+5,phenol,ptm,pTM,110,25,0.5518
+5,acetonitrile,probe_plddt,probe pLDDT,100,27,0.6887
+5,acetonitrile,probe_pae,probe interface PAE,100,27,0.6076
+5,acetonitrile,iptm,ipTM,100,27,0.5089
+5,acetonitrile,confidence_score,confidence score,100,27,0.5875
+5,acetonitrile,complex_iplddt,complex ipLDDT,100,27,0.5698
+5,acetonitrile,complex_ipde,complex iPDE,100,27,0.4632
+5,acetonitrile,complex_plddt,complex pLDDT,100,27,0.5571
+5,acetonitrile,complex_pde,complex PDE,100,27,0.4290
+5,acetonitrile,ptm,pTM,100,27,0.4784
+5,acetamide,probe_plddt,probe pLDDT,125,29,0.7313
+5,acetamide,probe_pae,probe interface PAE,125,29,0.6788
+5,acetamide,iptm,ipTM,125,29,0.4686
+5,acetamide,confidence_score,confidence score,125,29,0.4551
+5,acetamide,complex_iplddt,complex ipLDDT,125,29,0.4784
+5,acetamide,complex_ipde,complex iPDE,125,29,0.4497
+5,acetamide,complex_plddt,complex pLDDT,125,29,0.4838
+5,acetamide,complex_pde,complex PDE,125,29,0.4389
+5,acetamide,ptm,pTM,125,29,0.5081
+5,benzene,probe_plddt,probe pLDDT,115,25,0.6844
+5,benzene,probe_pae,probe interface PAE,115,25,0.7036
+5,benzene,iptm,ipTM,115,25,0.5444
+5,benzene,confidence_score,confidence score,115,25,0.5656
+5,benzene,complex_iplddt,complex ipLDDT,115,25,0.5000
+5,benzene,complex_ipde,complex iPDE,115,25,0.5356
+5,benzene,complex_plddt,complex pLDDT,115,25,0.4656
+5,benzene,complex_pde,complex PDE,115,25,0.4511
+5,benzene,ptm,pTM,115,25,0.4500
+5,isopropanol,probe_plddt,probe pLDDT,135,26,0.8183
+5,isopropanol,probe_pae,probe interface PAE,135,26,0.6725
+5,isopropanol,iptm,ipTM,135,26,0.5300
+5,isopropanol,confidence_score,confidence score,135,26,0.5459
+5,isopropanol,complex_iplddt,complex ipLDDT,135,26,0.5529
+5,isopropanol,complex_ipde,complex iPDE,135,26,0.5159
+5,isopropanol,complex_plddt,complex pLDDT,135,26,0.5609
+5,isopropanol,complex_pde,complex PDE,135,26,0.4638
+5,isopropanol,ptm,pTM,135,26,0.5185
+5,methylammonium,probe_plddt,probe pLDDT,100,13,0.8435
+5,methylammonium,probe_pae,probe interface PAE,100,13,0.7277
+5,methylammonium,iptm,ipTM,100,13,0.5508
+5,methylammonium,confidence_score,confidence score,100,13,0.5818
+5,methylammonium,complex_iplddt,complex ipLDDT,100,13,0.5928
+5,methylammonium,complex_ipde,complex iPDE,100,13,0.5685
+5,methylammonium,complex_plddt,complex pLDDT,100,13,0.5707
+5,methylammonium,complex_pde,complex PDE,100,13,0.5066
+5,methylammonium,ptm,pTM,100,13,0.5597
+5,ethanol,probe_plddt,probe pLDDT,140,32,0.7551
+5,ethanol,probe_pae,probe interface PAE,140,32,0.5940
+5,ethanol,iptm,ipTM,140,32,0.4703
+5,ethanol,confidence_score,confidence score,140,32,0.6367
+5,ethanol,complex_iplddt,complex ipLDDT,140,32,0.5760
+5,ethanol,complex_ipde,complex iPDE,140,32,0.4392
+5,ethanol,complex_plddt,complex pLDDT,140,32,0.6440
+5,ethanol,complex_pde,complex PDE,140,32,0.4863
+5,ethanol,ptm,pTM,140,32,0.5499
+5,all,probe_plddt,probe pLDDT,970,222,0.7322
+5,all,probe_pae,probe interface PAE,970,222,0.6569
+5,all,iptm,ipTM,970,222,0.5084
+5,all,confidence_score,confidence score,970,222,0.5288
+5,all,complex_iplddt,complex ipLDDT,970,222,0.5026
+5,all,complex_ipde,complex iPDE,970,222,0.4804
+5,all,complex_plddt,complex pLDDT,970,222,0.5203
+5,all,complex_pde,complex PDE,970,222,0.4542
+5,all,ptm,pTM,970,222,0.4923
