@@ -3,6 +3,10 @@
 
 Los archivos ya presentes no se vuelven a bajar. Registra el resultado de cada
 descarga en results/references.csv (pdb_id, status, path, bytes).
+
+Con --apo baja en cambio los cristales apo del indice a apo_references_dir y registra
+el resultado en results/apo_references.csv. Los necesitan compare_crystals.py y
+Set_Paper/scripts/11_conformational.py.
 """
 import argparse
 import sys
@@ -44,19 +48,23 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--config", default=None)
     ap.add_argument("--threads", type=int, default=8)
+    ap.add_argument("--apo", action="store_true",
+                    help="bajar los cristales apo (a apo_references_dir) en lugar de los holo")
     args = ap.parse_args()
     cfg = load_config(args.config)
 
     index = pd.read_csv(cfg["results_dir"] / "index.csv")
-    ids = sorted(index.holo.str.upper().unique())
-    dest_dir = cfg["references_dir"]
+    col, dest_key, log_name = (("apo", "apo_references_dir", "apo_references.csv") if args.apo
+                               else ("holo", "references_dir", "references.csv"))
+    ids = sorted(index[col].dropna().str.upper().unique())
+    dest_dir = cfg[dest_key]
     dest_dir.mkdir(parents=True, exist_ok=True)
 
     with ThreadPoolExecutor(args.threads) as ex:
         rows = list(ex.map(lambda i: fetch(i, cfg["rcsb_url"], dest_dir), ids))
 
     df = pd.DataFrame(rows).sort_values("pdb_id")
-    df.to_csv(cfg["results_dir"] / "references.csv", index=False)
+    df.to_csv(cfg["results_dir"] / log_name, index=False)
     print(df.status.value_counts().to_string())
     bad = df[df.status.str.startswith("error")]
     if len(bad):

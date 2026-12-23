@@ -40,6 +40,21 @@ GitHub and will be archived on Zenodo.
 python Set_Paper/scripts/02_table2_pocket.py
 ```
 
+### Reference crystals
+
+The holo and apo crystal structures are not stored in the repository; they are
+downloaded from the RCSB PDB (mmCIF) into `data/references/{holo,apo}/`.
+Files already present are skipped.
+
+```bash
+for s in apo holo; do
+  python Set_Replicas/scripts/02_fetch_references.py --config Set_Replicas/config/$s.yaml        # holo crystals
+  python Set_Replicas/scripts/02_fetch_references.py --config Set_Replicas/config/$s.yaml --apo  # apo crystals
+done
+```
+
+`Set_Paper/scripts/11_conformational.py` needs both.
+
 ## Licence
 
 Code: MIT (`LICENSE`). Derived data: CC BY 4.0 (`LICENSE-DATA`).
